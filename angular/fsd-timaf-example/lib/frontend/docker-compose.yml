@@ -1,0 +1,15 @@
+name: fsd
+services:
+  frontend:
+    build: .
+    container_name: fsd-frontend
+    ports:
+      - '127.0.0.1:80:80'
+    networks:
+      - frontend-backend
+    restart: always
+
+networks:
+  frontend-backend:
+    name: fsd-frontend-backend
+    external: true

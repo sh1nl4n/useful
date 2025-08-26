@@ -1,0 +1,3 @@
+@for (alert of alerts$ | async; track alert.id) {
+	<fsd-alert-component [alert]="alert" />
+}
